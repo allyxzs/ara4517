@@ -1,0 +1,33 @@
+{
+ "n": 4517,
+ "name": "Dominoes Chronicler",
+ "function": "dominoes chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#7aa2f7",
+ "layout": "bench",
+ "port": 45170,
+ "defaults": [
+  30.0,
+  7.5,
+  3.0,
+  9.0
+ ],
+ "result": [
+  22.5,
+  2.5,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (domino rounds)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"38\" width=\"76\" height=\"44\" rx=\"10\" fill=\"none\" stroke=\"#7aa2f7\" stroke-width=\"6\"/><path d=\"M62 38 V82\" stroke=\"#7aa2f7\" stroke-width=\"5\"/><circle cx=\"43\" cy=\"60\" r=\"6\" fill=\"#7aa2f7\"/><circle cx=\"74\" cy=\"50\" r=\"5\" fill=\"#7aa2f7\"/><circle cx=\"88\" cy=\"70\" r=\"5\" fill=\"#7aa2f7\"/><circle cx=\"74\" cy=\"70\" r=\"5\" fill=\"#7aa2f7\"/><circle cx=\"88\" cy=\"50\" r=\"5\" fill=\"#7aa2f7\"/></svg>"
+}
